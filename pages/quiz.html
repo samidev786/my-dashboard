@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./tools.css">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    .active{
+        background-color: rgba(202, 202, 202,0.3) !important; 
+    }
+</style>
+<body>
+<div class="main-container  p-3">
+    <!-- for large screens  -->
+     <div class="sidebar">
+    <div class="logo-div d-flex gap-1 mt-3">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBjgXDUvEHMjJJlT6yMh_kWZ2UKT4Joc7Yqg&s" class="logo-img" alt="">
+        <div class="logo-content">
+            <h5 class="text-white fw-bold pb-1">My Dashboard</h5>
+            <p class="text-white">Frontend . Portfolio</p>
+        </div>
+    </div>
+    <div class="option-container text-white d-flex flex-column my-4 fw-bold ">
+        <a href="../index.html" class="option text-white text-decoration-none">Home</a>
+        <a href="./games.html" class="option text-white text-decoration-none">Games</a>
+        <a href="./tools.html" class="option text-white text-decoration-none">Tools</a>
+        <a href="./quiz.html" class="active option text-white text-decoration-none">Apps and Quizzes</a>
+        <a href="./utility.html" class="option text-white text-decoration-none">Websites</a>
+    </div>
+         <div class="profile-div d-flex ">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_G5YBCaj0KQqIkHju0G_oopSu0Ww2YruZcQ&s" class="logo-img" alt="">
+        <div class="profile-content">
+            <h6 class="text-white fw-bold pb-1">Sami Shaikh</h6>
+            <p class="text-white">Frontend Developer</p>
+        </div>
+    </div>
+    <div class="profile-views mt-4 d-flex justify-content-between">
+        <p>Profile Views</p>
+        <p>1,361</p>
+    </div>
+    <div class="intern mt-3 mb-5">
+        <p>SMIT &nbsp;&nbsp;•&nbsp;&nbsp; CodeAlpha Intern</p>
+    </div>
+    </div>
+    <!-- for small screens  -->
+     <div class="bottom-nav fixed-bottom justify-content-evenly mb- py-3">
+     <a href="../index.html" class="option text-white text-decoration-none"><i class="fas fa-home text-white"></i></a>
+     <a href="./games.html" class="option text-white text-decoration-none"><i class="fas fa-tools text-white"></i></a>
+     <a href="./tools.html" class="option text-white text-decoration-none"><i class="fas fa-gamepad text-white"></i></a>
+     <a href="./quiz.html" class="active-small option text-white text-decoration-none"><i class="fab fa-superpowers text-white"></i></a>
+     <a href="./utility.html" class="option text-white text-decoration-none"><i class="fas fa-cog"></i></a>
+      <!-- <a href="" class="option text-white text-decoration-none"><i class="fas fa-feather-alt text-white"></i></a> -->
+     </div>
+     <div class="top-nav fixed-top px-4 py-3">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBjgXDUvEHMjJJlT6yMh_kWZ2UKT4Joc7Yqg&s" alt="">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_G5YBCaj0KQqIkHju0G_oopSu0Ww2YruZcQ&s" alt="">
+     </div>
+      <div class="second-main text-center text-white">
+      <h1 class="fw-bold pt-3">Apps and Quizzes!</h1>
+      <p>Toggle light on and off — a simple interactive project.</p>
+      <div class="row">
+        <div class="col col-xl-4 col-lg-4 col-md-6 col-sm-12 col-12 mt-4">
+            <div class="card pt-4 pb-5 px-4">
+                <h1 class="icon"></h1>
+                <h4>Quiz App</h4>
+                <p>Test your knowledge in Javascript by a Quiz!</p>
+                <a href="https://samidev786.github.io/quiz-app/" class="btn px-3 py-2 bg-primary">Launch</a>
+            </div>
+        </div>
+             <div class="col col-xl-4 col-lg-4 col-md-6 col-sm-12 col-12 mt-4">
+            <div class="card pt-4 pb-5 px-4">
+                <h1 class="icon"></h1>
+                <h4>Flashlight</h4>
+                <p>Easy to use flashlight, with clean & simple UI!</p>
+                <a href="https://samidev786.github.io/glower/" class="btn px-3 py-2 bg-primary">Launch</a>
+            </div>
+        </div>
+             <div class="col col-xl-4 col-lg-4 col-md-6 col-sm-12 col-12 mt-4">
+            <div class="card pt-4 pb-5 px-4">
+                <h1 class="icon"></h1>
+                <h4>Color Animator</h4>
+                <p>Generate Your favourite color.</p>
+                <a href="https://samidev786.github.io/color-generator/" class="btn px-3 py-2 bg-primary">Launch</a>
+            </div>
+        </div>
+         <div class="col col-xl-4 col-lg-4 col-md-6 col-sm-12 col-12 mt-4">
+            <div class="card pt-4 pb-5 px-4">
+                <h1 class="icon"></h1>
+                <h4>Website Creator</h4>
+                <p>Create Your own website without coding</p>
+                <a href="https://samidev786.github.io/Javascript-Website-Creator/" class="btn px-3 py-2 bg-primary ">Launch</a>
+            </div>
+        </div>
+        <div class="col col-xl-4 col-lg-4 col-md-6 col-sm-12 col-12 mt-4">
+            <div class="card pt-4 pb-5 px-4">
+                <h1 class="icon"></h1>
+                <h4>Password Validator</h4>
+                <p>Check your password is strong or weak!</p>
+                <a href="https://samidev786.github.io/pass-checker/" class="btn px-3 py-2 bg-primary ">Launch</a>
+            </div>
+        </div>
+      </div>
+      </div>
+
+
+</div>
+<script src="../script.js"></script>
+</body>
+</html>
